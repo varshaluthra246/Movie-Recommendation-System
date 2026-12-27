@@ -1,0 +1,125 @@
+.stApp {
+    background: #171329;
+    color: #FFFFFF;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Main Heading */
+
+.main-title {
+    background: linear-gradient(
+        120deg,
+        #251E40,
+        #49327D,
+        #7654D8
+    );
+    color: white;
+    padding: 28px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: 800;
+    border-radius: 16px;
+    margin-bottom: 25px;
+    box-shadow: 0 6px 20px rgba(118,84,216,0.2);
+}
+
+/* Subtitle */
+
+.subtitle {
+    color: #C4B5FD;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+/* Section headings */
+
+.section-title {
+    color: #C4B5FD;
+    font-size: 21px;
+    font-weight: 700;
+    border-left: 5px solid #8B5CF6;
+    padding: 10px 15px;
+    background: #251E40;
+    border-radius: 7px;
+    margin: 20px 0;
+}
+
+/* Select box */
+
+.stSelectbox label {
+    color: #C4B5FD !important;
+    font-weight: 650;
+}
+
+.stSelectbox div[data-baseweb="select"] > div {
+    background: #251E40;
+    border: 1px solid #7654D8;
+    border-radius: 10px;
+    color: white;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background: linear-gradient(
+        110deg,
+        #7654D8,
+        #8B5CF6
+    );
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 12px;
+    transition: 0.25s ease;
+}
+
+.stButton > button:hover {
+    background: #9B7AF5;
+    color: white;
+    border: none;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(139,92,246,0.3);
+}
+
+/* Recommendation cards */
+
+.movie-card {
+    background: #251E40;
+    border: 1px solid #49327D;
+    border-left: 4px solid #8B5CF6;
+    padding: 16px;
+    margin: 10px 0;
+    border-radius: 10px;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.movie-card:hover {
+    background: #302650;
+    transform: translateX(5px);
+}
+
+/* Info messages */
+
+[data-testid="stAlert"] {
+    background: #251E40;
+    color: #DDD6FE;
+    border-radius: 10px;
+}
+
+/* General text */
+
+.stMarkdown, p, label {
+    color: #E9E4F5;
+}
+
+/* Divider */
+
+hr {
+    border-color: #49327D;
+}
