@@ -29,7 +29,7 @@ movies = pd.DataFrame(movies_list)
 from huggingface_hub import hf_hub_download
 
 # Hugging Face repository
-REPO_ID = "YOUR_USERNAME/movie-recommendation-model"
+REPO_ID = "Varsha42/movie-recommendation-model"
 
 
 @st.cache_resource
