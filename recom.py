@@ -16,13 +16,51 @@ def load_css():
         )
 
 load_css()
-
+'''
 try:
     movies_list = pickle.load(open('movies.pkl','rb'))
     similarity = pickle.load(open('similarity.pkl','rb'))
 except FileNotFoundError:
     st.error("Model files not found. Please run the notebook 'Recommendation System.ipynb' to generate 'movies.pkl' & 'similarity.pkl'.")
     st.stop()
+
+movies = pd.DataFrame(movies_list)
+'''
+from huggingface_hub import hf_hub_download
+
+# Hugging Face repository
+REPO_ID = "YOUR_USERNAME/movie-recommendation-model"
+
+
+@st.cache_resource
+def load_model():
+
+    movies_path = hf_hub_download(
+        repo_id=REPO_ID,
+        filename="movies.pkl"
+    )
+
+    similarity_path = hf_hub_download(
+        repo_id=REPO_ID,
+        filename="similarity.pkl"
+    )
+
+    with open(movies_path, "rb") as file:
+        movies_list = pickle.load(file)
+
+    with open(similarity_path, "rb") as file:
+        similarity = pickle.load(file)
+
+    return movies_list, similarity
+
+
+try:
+    movies_list, similarity = load_model()
+
+except Exception as e:
+    st.error(f"Unable to load recommendation models: {e}")
+    st.stop()
+
 
 movies = pd.DataFrame(movies_list)
 
