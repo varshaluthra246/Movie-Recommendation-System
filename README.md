@@ -2,6 +2,8 @@
 
 An intelligent Movie Recommendation System built using Python, Machine Learning (ML), Natural Language Processing (NLP), Pandas, NumPy, Scikit-learn, and Streamlit.
 
+<a href = "https://aicode-reviewer-project.streamlit.app/"> <b> VIEW LIVE PROJECT </b> </a>
+
 # ✨ Features
 # 🎬 1. Movie Recommendation System
 
