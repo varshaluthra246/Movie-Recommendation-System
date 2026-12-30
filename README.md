@@ -49,6 +49,11 @@ If a user selects Avengers: Endgame, the system may recommend other superhero an
     <li>Generate Processed Movie Dataset</li>
 </ul>
 
+# Application Preview:
+
+<img width="822" height="780" alt="img1" src="https://github.com/user-attachments/assets/fe8ca1e8-3ad2-4595-b289-3689c17213d1" />
+
+
 # 🛠️ Technologies Used
 
 <table border="1" cellpadding="10" cellspacing="0">
