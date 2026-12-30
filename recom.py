@@ -16,16 +16,7 @@ def load_css():
         )
 
 load_css()
-'''
-try:
-    movies_list = pickle.load(open('movies.pkl','rb'))
-    similarity = pickle.load(open('similarity.pkl','rb'))
-except FileNotFoundError:
-    st.error("Model files not found. Please run the notebook 'Recommendation System.ipynb' to generate 'movies.pkl' & 'similarity.pkl'.")
-    st.stop()
 
-movies = pd.DataFrame(movies_list)
-'''
 from huggingface_hub import hf_hub_download
 
 # Hugging Face repository
