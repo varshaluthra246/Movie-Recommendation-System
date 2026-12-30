@@ -108,7 +108,7 @@ If a user selects Avengers: Endgame, the system may recommend other superhero an
 
 <b> Main Algorithm: </b> Content-Based Filtering using Cosine Similarity.
 
-<b> Feature Extraction: <b> CountVectorizer or TF-IDF.
+<b> Feature Extraction: </b> CountVectorizer or TF-IDF.
 
 Project Explanation:
 
